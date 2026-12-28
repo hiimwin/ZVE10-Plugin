@@ -283,3 +283,7 @@ button{cursor:pointer;background:none;border:none}
   .mbar{max-width:760px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Dấu ấn riêng của bản dựng này — chỉ có ở bản local, không nằm trong PR. */
+.brand-wrap{display:flex;flex-direction:column;gap:1px;min-width:0}
+.by{font-size:11px;letter-spacing:.02em;color:var(--sub);white-space:nowrap}

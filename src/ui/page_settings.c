@@ -263,11 +263,11 @@ static void system_build(zvp_ui_t *ui, lv_obj_t *page)
     lv_obj_set_pos(s_sys.lbl_gate, 16, 16);
 
     lv_obj_t *lbl_oss = zvp_ui_make_label(info_card,
-                                          ZVP_TR("ZVE10-Plugin · 免费开源软件 · 严禁商业倒卖",
-                                                 "ZVE10-Plugin · Free & Open Source · Not for Resale",
-                                                 "ZVE10-Plugin · Mã nguồn mở miễn phí · Cấm bán lại",
-                                                 "ZVE10-Plugin · 無料OSS · 商用転売禁止",
-                                                 "ZVE10-Plugin · โอเพนซอร์สฟรี · ห้ามจำหน่ายต่อ", "ZVE10-Plugin · Sumber Terbuka Gratis · Dilarang Dijual", "ZVE10-Plugin · 免費開源軟體 · 嚴禁商業倒賣"),
+                                          ZVP_TR("Made by Win · Lê Quang Trung",
+                                                 "Made by Win · Lê Quang Trung",
+                                                 "Made by Win · Lê Quang Trung",
+                                                 "Made by Win · Lê Quang Trung",
+                                                 "Made by Win · Lê Quang Trung", "Made by Win · Lê Quang Trung", "Made by Win · Lê Quang Trung"),
                                           &zvp_font_zh18, ZVP_COLOR_WHITE);
     lv_obj_set_pos(lbl_oss, 16, 48);
 }
