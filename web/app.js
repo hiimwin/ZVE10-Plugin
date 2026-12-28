@@ -619,9 +619,10 @@ function startSave(list) {
   var others = list.length - photos.length;
   var mode = saveModeName();
   if (mode === 'share') {
-    var shareable = (list.filter(function (it) { return it.kind === 'jpg' || it.kind === 'mp4'; }));
-    if (!shareable.length) { toast(T('toast.noPhoto')); return; }
-    prepareShare(shareable, list.length - shareable.length);
+    /* Khong tu quyet loai nao "dang duoc luu" nua: dua het len he thong,
+       chinh no tra loi nhan duoc gi. Xem largestShareable(). */
+    if (!list.length) { toast(T('toast.noPhoto')); return; }
+    prepareShare(list.slice(), 0);
     return;
   }
   if (!photos.length) {
@@ -636,6 +637,28 @@ function startSave(list) {
 
 /* --- path A: Web Share API (secure context; iOS => "Save N Images" to Photos) */
 var SHARE_MAX_BYTES = 350 * 1024 * 1024;
+/* May anh chi sinh bon kind, xem zvp_share_classify_media() ben C:
+   jpg (.jpg/.jpeg) - arw (.arw) - mp4 (.mp4) - file (con lai). */
+var SHARE_MIME = { jpg: 'image/jpeg', arw: 'image/x-sony-arw', mp4: 'video/mp4' };
+function mimeOf(it) { return SHARE_MIME[it.kind] || 'application/octet-stream'; }
+/* He thong khong nhan ca lo thi nhuong dan, bo tu loai de bi tu choi nhat,
+   thay vi choi thang. Tra ve tap lon nhat ma no chiu nhan. */
+var SHARE_DROP_ORDER = ['file', 'arw', 'mp4'];
+function largestShareable(files, items) {
+  if (!navigator.canShare) return null;
+  try { if (files.length && navigator.canShare({ files: files })) return { files: files, items: items }; }
+  catch (e) { /* vai trinh duyet nem loi khi gap kieu la */ }
+  for (var i = 0; i < SHARE_DROP_ORDER.length; i++) {
+    var drop = SHARE_DROP_ORDER.slice(0, i + 1);
+    var nf = [], ni = [];
+    for (var j = 0; j < items.length; j++) {
+      if (drop.indexOf(items[j].kind) < 0) { nf.push(files[j]); ni.push(items[j]); }
+    }
+    if (!nf.length) continue;
+    try { if (navigator.canShare({ files: nf })) return { files: nf, items: ni }; } catch (e) {}
+  }
+  return null;
+}
 function prepareShare(list, skipped) {
   var total = 0;
   list.forEach(function (it) { total += (+it.size || 0); });
@@ -656,15 +679,17 @@ function prepareShare(list, skipped) {
         if (!r.ok) throw new Error('http ' + r.status);
         return r.blob();
       }).then(function (b) {
-        var type = it.kind === 'mp4' ? 'video/mp4' : 'image/jpeg';
-        files.push(new File([b], it.name, { type: type }));
+        files.push(new File([b], it.name, { type: mimeOf(it) }));
       });
     });
   });
   chain.then(function () {
     busy(false);
     if (!files.length) { toast(T('toast.shareFail')); return; }
-    S.pending = { files: files, items: list, skipped: skipped || 0 };
+    var pick = largestShareable(files, list);
+    if (!pick) { toast(T('toast.shareFail')); return; }
+    S.pending = { files: pick.files, items: pick.items,
+                  skipped: (skipped || 0) + (files.length - pick.files.length) };
     askShare();
   }).catch(function () {
     busy(false); toast(T('toast.shareFail'));
@@ -675,7 +700,7 @@ function askShare() {
   var t = $('toast');
   t.innerHTML = '';
   var sp = document.createElement('span');
-  sp.textContent = (p.skipped ? T('toast.photoOnly', { n: p.skipped }) + '  ' : '') +
+  sp.textContent = (p.skipped ? T('toast.sheetSkipped', { n: p.skipped }) + '  ' : '') +
     T('save.ready', { n: p.files.length }) + '  ';
   t.appendChild(sp);
   var b = document.createElement('button');

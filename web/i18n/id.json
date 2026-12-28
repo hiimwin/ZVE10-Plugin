@@ -104,6 +104,7 @@
   "toast.dirFail": "Gagal membaca folder.",
   "toast.noPhoto": "Hanya foto JPG yang bisa langsung masuk galeri sistem.",
   "toast.photoOnly": "{n} berkas non-JPG dilewati.",
+  "toast.sheetSkipped": "Sistem tidak menerima {n} berkas, jadi dilewati.",
   "toast.batchTooBig": "Kumpulan ini {mb} MB. Pilih lebih sedikit berkas (maksimal {max} MB sekali jalan).",
   "toast.shareFail": "Panel berbagi tidak tersedia di sini.",
   "toast.shareDone": "{n} berkas diserahkan ke panel berbagi.",

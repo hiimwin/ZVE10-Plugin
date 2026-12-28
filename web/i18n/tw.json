@@ -104,6 +104,7 @@
   "toast.dirFail": "讀取目錄失敗。",
   "toast.noPhoto": "只有 JPG 照片能直接存入系統相簿。",
   "toast.photoOnly": "已略過 {n} 個非 JPG 檔案。",
+  "toast.sheetSkipped": "系統不接受 {n} 個檔案，已略過。",
   "toast.batchTooBig": "這批共 {mb} MB，請少選一些（每次最多 {max} MB）。",
   "toast.shareFail": "此處無法使用分享面板。",
   "toast.shareDone": "已將 {n} 個檔案交給分享面板。",

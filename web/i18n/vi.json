@@ -104,6 +104,7 @@
   "toast.dirFail": "Không đọc được thư mục.",
   "toast.noPhoto": "Chỉ ảnh JPG mới vào thẳng thư viện Ảnh được.",
   "toast.photoOnly": "Đã bỏ qua {n} tệp không phải JPG.",
+  "toast.sheetSkipped": "Hệ thống không nhận {n} tệp nên đã bỏ qua.",
   "toast.batchTooBig": "Lô này nặng {mb} MB. Hãy chọn ít tệp hơn (tối đa {max} MB mỗi lượt).",
   "toast.shareFail": "Ở đây không dùng được bảng chia sẻ.",
   "toast.shareDone": "Đã đưa {n} tệp sang bảng chia sẻ.",

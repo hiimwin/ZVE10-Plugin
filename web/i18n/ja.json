@@ -104,6 +104,7 @@
   "toast.dirFail": "フォルダーを読み込めませんでした。",
   "toast.noPhoto": "写真アプリへ直接保存できるのは JPG だけです。",
   "toast.photoOnly": "JPG 以外の {n} 件をスキップしました。",
+  "toast.sheetSkipped": "{n} 件はシステムが受け付けないため除外しました。",
   "toast.batchTooBig": "このまとまりは {mb} MB です。選ぶ数を減らしてください（1 回あたり最大 {max} MB）。",
   "toast.shareFail": "ここでは共有シートを使えません。",
   "toast.shareDone": "{n} 件を共有シートに渡しました。",

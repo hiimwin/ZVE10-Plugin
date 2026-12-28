@@ -35,7 +35,8 @@
     "d\":\"已加入 FTP 队列（{n} 项）。\",\"toast.galRefreshed\":\"相册已刷新。\",\"toast.ipFail\":\"无法识别当前设备 IP。\",\"toast.ipFilled\":\"已填入 {ip}。\",\"toast.loadFail\":\"加" \
     "载失败，请检查 Wi-Fi 连接。\",\"toast.netErr\":\"网络异常。\",\"toast.noPhoto\":\"只有 JPG 照片能直接存入系统相册。\",\"toast.photoOnly\":\"已跳过 {n} 个非 JPG 文件。\",\"toast.saveDone\"" \
     ":\"已完成：{n} 张照片。\",\"toast.savedCleared\":\"已清除“已保存”标记。\",\"toast.scanning\":\"正在扫描 SD 卡…\",\"toast.shareCancel\":\"已取消分享。\",\"toast.shareDone\":\"已将 {" \
-    "n} 个文件交给分享面板。\",\"toast.shareFail\":\"此处无法使用分享面板。\",\"toast.theme.auto\":\"主题：跟随系统\",\"toast.theme.dark\":\"主题：深色\",\"toast.theme.light\":\"主题：浅色\"}"
+    "n} 个文件交给分享面板。\",\"toast.shareFail\":\"此处无法使用分享面板。\",\"toast.sheetSkipped\":\"系统不接受 {n} 个文件，已跳过。\",\"toast.theme.auto\":\"主题：跟随系统\",\"toast.theme.dark\"" \
+    ":\"主题：深色\",\"toast.theme.light\":\"主题：浅色\"}"
 
 #define ZVP_WEB_DICT_TW \
     "\"tw\":{\"app.title\":\"Sony ZV-E10 無線快傳\",\"auth.doctitle\":\"ZV-E10 無線快傳 · 存取驗證\",\"auth.hint\":\"請掃描相機上的 QR 碼自動登入，或輸入相機螢幕顯示的 8 位 PIN 碼。\",\"auth.pl" \
@@ -63,8 +64,8 @@
     "Queued\":\"已加入 FTP 佇列（{n} 項）。\",\"toast.galRefreshed\":\"相簿已重新整理。\",\"toast.ipFail\":\"無法辨識目前裝置 IP。\",\"toast.ipFilled\":\"已填入 {ip}。\",\"toast.loadFai" \
     "l\":\"載入失敗，請檢查 Wi-Fi 連線。\",\"toast.netErr\":\"網路異常。\",\"toast.noPhoto\":\"只有 JPG 照片能直接存入系統相簿。\",\"toast.photoOnly\":\"已略過 {n} 個非 JPG 檔案。\",\"toast.sav" \
     "eDone\":\"已完成：{n} 張照片。\",\"toast.savedCleared\":\"已清除「已儲存」標記。\",\"toast.scanning\":\"正在掃描 SD 卡…\",\"toast.shareCancel\":\"已取消分享。\",\"toast.shareDone\"" \
-    ":\"已將 {n} 個檔案交給分享面板。\",\"toast.shareFail\":\"此處無法使用分享面板。\",\"toast.theme.auto\":\"主題：跟隨系統\",\"toast.theme.dark\":\"主題：深色\",\"toast.theme.light\":\"主題：" \
-    "淺色\"}"
+    ":\"已將 {n} 個檔案交給分享面板。\",\"toast.shareFail\":\"此處無法使用分享面板。\",\"toast.sheetSkipped\":\"系統不接受 {n} 個檔案，已略過。\",\"toast.theme.auto\":\"主題：跟隨系統\",\"toast.them" \
+    "e.dark\":\"主題：深色\",\"toast.theme.light\":\"主題：淺色\"}"
 
 #define ZVP_WEB_DICT_EN \
     "\"en\":{\"app.title\":\"ZV-E10 Wireless Share\",\"auth.doctitle\":\"ZV-E10 Wireless Share · Verification\",\"auth.hint\":\"Scan the QR code on the cam" \
@@ -102,8 +103,8 @@
     "nnection.\",\"toast.netErr\":\"Network error.\",\"toast.noPhoto\":\"Only JPG photos can go straight into Photos.\",\"toast.photoOnly\":\"{n} non-JPG f" \
     "ile(s) were skipped.\",\"toast.saveDone\":\"Finished: {n} photo(s).\",\"toast.savedCleared\":\"The “saved” marks were cleared.\",\"toast.scanning\":\"" \
     "Scanning the SD card…\",\"toast.shareCancel\":\"Sharing cancelled.\",\"toast.shareDone\":\"Handed {n} file(s) to the share sheet.\",\"toast.shareFail\"" \
-    ":\"The share sheet is not available here.\",\"toast.theme.auto\":\"Theme: follow the system\",\"toast.theme.dark\":\"Theme: dark\",\"toast.theme.light" \
-    "\":\"Theme: light\"}"
+    ":\"The share sheet is not available here.\",\"toast.sheetSkipped\":\"The system would not take {n} file(s), so they were skipped.\",\"toast.theme.auto" \
+    "\":\"Theme: follow the system\",\"toast.theme.dark\":\"Theme: dark\",\"toast.theme.light\":\"Theme: light\"}"
 
 #define ZVP_WEB_DICT_VI \
     "\"vi\":{\"app.title\":\"ZV-E10 Chia sẻ không dây\",\"auth.doctitle\":\"ZV-E10 Chia sẻ không dây · Xác thực\",\"auth.hint\":\"Quét mã QR trên máy ảnh đ" \
@@ -140,8 +141,9 @@
     "IP của thiết bị này.\",\"toast.ipFilled\":\"Đã điền {ip}.\",\"toast.loadFail\":\"Không tải được. Kiểm tra lại kết nối Wi-Fi.\",\"toast.netErr\":\"Lỗi " \
     "mạng.\",\"toast.noPhoto\":\"Chỉ ảnh JPG mới vào thẳng thư viện Ảnh được.\",\"toast.photoOnly\":\"Đã bỏ qua {n} tệp không phải JPG.\",\"toast.saveDone\"" \
     ":\"Xong: {n} ảnh.\",\"toast.savedCleared\":\"Đã xoá dấu “đã lưu”.\",\"toast.scanning\":\"Đang quét thẻ SD…\",\"toast.shareCancel\":\"Đã huỷ chia sẻ.\"" \
-    ",\"toast.shareDone\":\"Đã đưa {n} tệp sang bảng chia sẻ.\",\"toast.shareFail\":\"Ở đây không dùng được bảng chia sẻ.\",\"toast.theme.auto\":\"Giao diệ" \
-    "n: theo hệ thống\",\"toast.theme.dark\":\"Giao diện: tối\",\"toast.theme.light\":\"Giao diện: sáng\"}"
+    ",\"toast.shareDone\":\"Đã đưa {n} tệp sang bảng chia sẻ.\",\"toast.shareFail\":\"Ở đây không dùng được bảng chia sẻ.\",\"toast.sheetSkipped\":\"Hệ thố" \
+    "ng không nhận {n} tệp nên đã bỏ qua.\",\"toast.theme.auto\":\"Giao diện: theo hệ thống\",\"toast.theme.dark\":\"Giao diện: tối\",\"toast.theme.light\"" \
+    ":\"Giao diện: sáng\"}"
 
 #define ZVP_WEB_DICT_JA \
     "\"ja\":{\"app.title\":\"ZV-E10 ワイヤレス転送\",\"auth.doctitle\":\"ZV-E10 ワイヤレス転送 · 認証\",\"auth.hint\":\"カメラの QR コードを読み取ると自動でログインします。またはカメラ画面に表示された 8 桁の PIN" \
@@ -172,7 +174,8 @@
     "IP を取得できませんでした。\",\"toast.ipFilled\":\"{ip} を入力しました。\",\"toast.loadFail\":\"読み込めませんでした。Wi-Fi 接続を確認してください。\",\"toast.netErr\":\"通信エラーです。\",\"toast.noPh" \
     "oto\":\"写真アプリへ直接保存できるのは JPG だけです。\",\"toast.photoOnly\":\"JPG 以外の {n} 件をスキップしました。\",\"toast.saveDone\":\"完了：{n} 枚。\",\"toast.savedCleared\":\"「保存済」マーク" \
     "を消去しました。\",\"toast.scanning\":\"SD カードをスキャン中…\",\"toast.shareCancel\":\"共有をキャンセルしました。\",\"toast.shareDone\":\"{n} 件を共有シートに渡しました。\",\"toast.shareFail\"" \
-    ":\"ここでは共有シートを使えません。\",\"toast.theme.auto\":\"テーマ：システムに合わせる\",\"toast.theme.dark\":\"テーマ：ダーク\",\"toast.theme.light\":\"テーマ：ライト\"}"
+    ":\"ここでは共有シートを使えません。\",\"toast.sheetSkipped\":\"{n} 件はシステムが受け付けないため除外しました。\",\"toast.theme.auto\":\"テーマ：システムに合わせる\",\"toast.theme.dark\":\"テーマ：ダーク\",\"" \
+    "toast.theme.light\":\"テーマ：ライト\"}"
 
 #define ZVP_WEB_DICT_TH \
     "\"th\":{\"app.title\":\"ZV-E10 แชร์ไฟล์ไร้สาย\",\"auth.doctitle\":\"ZV-E10 แชร์ไร้สาย · ยืนยันตัวตน\",\"auth.hint\":\"สแกนคิวอาร์โค้ดบนกล้องเพื่อเข้าส" \
@@ -209,8 +212,9 @@
     "\":\"ไม่พบ IP ของอุปกรณ์นี้\",\"toast.ipFilled\":\"ใส่ {ip} แล้ว\",\"toast.loadFail\":\"โหลดไม่สำเร็จ ตรวจสอบการเชื่อมต่อ Wi-Fi\",\"toast.netErr\":\"เ" \
     "ครือข่ายมีปัญหา\",\"toast.noPhoto\":\"เฉพาะไฟล์ JPG เท่านั้นที่บันทึกลงแอปรูปภาพได้โดยตรง\",\"toast.photoOnly\":\"ข้ามไฟล์ที่ไม่ใช่ JPG ไป {n} ไฟล์\"," \
     "\"toast.saveDone\":\"เสร็จแล้ว: {n} รูป\",\"toast.savedCleared\":\"ล้างเครื่องหมาย “บันทึกแล้ว” เรียบร้อย\",\"toast.scanning\":\"กำลังสแกนการ์ด SD…\"," \
-    "\"toast.shareCancel\":\"ยกเลิกการแชร์\",\"toast.shareDone\":\"ส่ง {n} ไฟล์ให้แผงแชร์แล้ว\",\"toast.shareFail\":\"ที่นี่ใช้แผงแชร์ไม่ได้\",\"toast.them" \
-    "e.auto\":\"ธีม: ตามระบบ\",\"toast.theme.dark\":\"ธีม: มืด\",\"toast.theme.light\":\"ธีม: สว่าง\"}"
+    "\"toast.shareCancel\":\"ยกเลิกการแชร์\",\"toast.shareDone\":\"ส่ง {n} ไฟล์ให้แผงแชร์แล้ว\",\"toast.shareFail\":\"ที่นี่ใช้แผงแชร์ไม่ได้\",\"toast.shee" \
+    "tSkipped\":\"ระบบไม่รับ {n} ไฟล์ จึงข้ามไป\",\"toast.theme.auto\":\"ธีม: ตามระบบ\",\"toast.theme.dark\":\"ธีม: มืด\",\"toast.theme.light\":\"ธีม: สว่า" \
+    "ง\"}"
 
 #define ZVP_WEB_DICT_ID \
     "\"id\":{\"app.title\":\"ZV-E10 Berbagi Nirkabel\",\"auth.doctitle\":\"ZV-E10 Berbagi Nirkabel · Verifikasi\",\"auth.hint\":\"Pindai kode QR pada kamer" \
@@ -250,8 +254,8 @@
     "\"toast.netErr\":\"Gangguan jaringan.\",\"toast.noPhoto\":\"Hanya foto JPG yang bisa langsung masuk galeri sistem.\",\"toast.photoOnly\":\"{n} berkas " \
     "non-JPG dilewati.\",\"toast.saveDone\":\"Selesai: {n} foto.\",\"toast.savedCleared\":\"Tanda “tersimpan” sudah dihapus.\",\"toast.scanning\":\"Meminda" \
     "i kartu SD…\",\"toast.shareCancel\":\"Berbagi dibatalkan.\",\"toast.shareDone\":\"{n} berkas diserahkan ke panel berbagi.\",\"toast.shareFail\":\"Pane" \
-    "l berbagi tidak tersedia di sini.\",\"toast.theme.auto\":\"Tema: mengikuti sistem\",\"toast.theme.dark\":\"Tema: gelap\",\"toast.theme.light\":\"Tema:" \
-    " terang\"}"
+    "l berbagi tidak tersedia di sini.\",\"toast.sheetSkipped\":\"Sistem tidak menerima {n} berkas, jadi dilewati.\",\"toast.theme.auto\":\"Tema: mengikuti" \
+    " sistem\",\"toast.theme.dark\":\"Tema: gelap\",\"toast.theme.light\":\"Tema: terang\"}"
 
 /* The PIN page, one copy per language. Only the copy the #if chain below
  * selects is referenced, so the other six cost nothing in the .so. */
@@ -747,99 +751,105 @@ static const char g_zvp_share_index_html[] =
     "are';\nif (isIOS()) return 'ios';\nreturn 'download';\n}\nfunction renderSaveHint() {\nvar el = $('save-mode-hint'); if (!el) return;\nel.textContent "
     "= T('save.mode.' + saveModeName());\n}\nfunction saveSel() {\nvar list = selectedItems();\nif (!list.length) return;\nstartSave(list);\n}\nfunction st"
     "artSave(list) {\nvar photos = list.filter(function (it) { return it.kind === 'jpg'; });\nvar others = list.length - photos.length;\nvar mode = saveMod"
-    "eName();\nif (mode === 'share') {\nvar shareable = (list.filter(function (it) { return it.kind === 'jpg' || it.kind === 'mp4'; }));\nif (!shareable.le"
-    "ngth) { toast(T('toast.noPhoto')); return; }\nprepareShare(shareable, list.length - shareable.length);\nreturn;\n}\nif (!photos.length) {\ntoast(T('to"
-    "ast.noPhoto'));\ndlList(list, 0, 1);   // quiet: do not overwrite the explanation we just showed\nreturn;\n}\nif (others > 0) toast(T('toast.photoOnly"
-    "', { n: others }));\nif (mode === 'ios') svOpen(photos);\nelse dlList(photos, 1);\n}\nvar SHARE_MAX_BYTES = 350 * 1024 * 1024;\nfunction prepareShare("
-    "list, skipped) {\nvar total = 0;\nlist.forEach(function (it) { total += (+it.size || 0); });\nif (total > SHARE_MAX_BYTES) {\ntoast(T('toast.batchTooB"
-    "ig', {\nmb: Math.round(total / 1048576), max: Math.round(SHARE_MAX_BYTES / 1048576)\n}));\nreturn;\n}\nbusy(true, T('save.preparing', { i: 0, n: list."
-    "length }));\nvar files = [];\nvar chain = Promise.resolve();\nlist.forEach(function (it, i) {\nchain = chain.then(function () {\nbusy(true, T('save.pr"
-    "eparing', { i: i + 1, n: list.length }));\nreturn fetch(origUrl(it.path), { cache: 'no-store' }).then(function (r) {\nif (r.status === 401) { global.l"
-    "ocation.reload(); throw 0; }\nif (!r.ok) throw new Error('http ' + r.status);\nreturn r.blob();\n}).then(function (b) {\nvar type = it.kind === 'mp4' "
-    "\? 'video/mp4' : 'image/jpeg';\nfiles.push(new File([b], it.name, { type: type }));\n});\n});\n});\nchain.then(function () {\nbusy(false);\nif (!files"
-    ".length) { toast(T('toast.shareFail')); return; }\nS.pending = { files: files, items: list, skipped: skipped || 0 };\naskShare();\n}).catch(function ("
-    ") {\nbusy(false); toast(T('toast.shareFail'));\n});\n}\nfunction askShare() {\nvar p = S.pending; if (!p) return;\nvar t = $('toast');\nt.innerHTML = "
-    "'';\nvar sp = document.createElement('span');\nsp.textContent = (p.skipped \? T('toast.photoOnly', { n: p.skipped }) + '  ' : '') +\nT('save.ready', {"
-    " n: p.files.length }) + '  ';\nt.appendChild(sp);\nvar b = document.createElement('button');\nb.className = 'btn sm pri'; b.textContent = T('save.open"
-    "Sheet');\nb.onclick = doShare;\nt.appendChild(b);\nt.className = 'toast on';\nif (toastTmr) clearTimeout(toastTmr);\ntoastTmr = setTimeout(function ()"
-    " { t.className = 'toast'; t.innerHTML = ''; }, 12000);\n}\nfunction doShare() {\nvar p = S.pending; if (!p) return;\n$('toast').className = 'toast'; $"
-    "('toast').innerHTML = '';\nnavigator.share({ files: p.files, title: T('app.title') }).then(function () {\np.items.forEach(function (it) { markSaved(it"
-    ".path); });\nflushSaved(); rerenderGal(); clearSel();\ntoast(T('toast.shareDone', { n: p.files.length }));\nS.pending = null;\n}).catch(function (e) {"
-    "\nif (e && e.name === 'AbortError') { toast(T('toast.shareCancel')); return; }\ntoast(T('toast.shareFail'));\n});\n}\nfunction svOpen(list) {\nS.svLis"
-    "t = list; S.svIdx = 0;\n$('sv-hint').innerHTML = '';\nvar h = $('sv-hint');\nvar strong = document.createElement('b'); strong.textContent = T('save.io"
-    "s.step1');\nh.appendChild(strong);\nh.appendChild(document.createTextNode(' ' + T('save.ios.step2')));\n$('saver').className = 'saver on';\nsvShow();\n"
-    "}\nfunction svShow() {\nvar it = S.svList[S.svIdx]; if (!it) { svClose(); return; }\n$('sv-img').src = viewUrl(it);\n$('sv-img').alt = it.name;\n$('sv"
-    "-meta').textContent = it.name + '  \\u00B7  ' + fmtSz(it.size) + (it.date \? '  \\u00B7  ' + it.date : '');\n$('sv-prog').textContent = (S.svIdx + 1) "
-    "+ ' / ' + S.svList.length;\n$('sv-prev').disabled = S.svIdx <= 0;\n$('sv-next').textContent = T(S.svIdx >= S.svList.length - 1 \? 'save.finish' : 'sav"
-    "e.saved');\n}\nfunction svStep(d) {\nvar n = S.svIdx + d;\nif (n < 0 || n >= S.svList.length) return;\nS.svIdx = n; svShow();\n}\nfunction svMarkNext("
-    ") {\nvar it = S.svList[S.svIdx];\nif (it) markSaved(it.path);\nif (S.svIdx >= S.svList.length - 1) {\nflushSaved(); svClose();\ntoast(T('toast.saveDon"
-    "e', { n: S.svList.length }));\nclearSel(); rerenderGal();\nreturn;\n}\nS.svIdx++; svShow();\n}\nfunction svClose() {\n$('saver').className = 'saver';\n"
-    "$('sv-img').removeAttribute('src');\nflushSaved(); rerenderGal();\n}\nfunction setSaveQuality(v) { S.svQuality = v; store(LS.sq, v); if ($('saver').cl"
-    "assName.indexOf('on') >= 0) svShow(); }\nfunction dlList(list, mark, quiet) {\nif (!list.length) return;\nvar i = 0, done = 0, failed = 0, stop = 0;\n"
-    "function halt() { stop = 1; }\nfunction finish() {\nbusy(false);\nif (mark && done) { flushSaved(); rerenderGal(); }\nif (stop) toast(T('toast.dlStopp"
-    "ed', { n: done }));\nelse if (failed) toast(T('toast.dlSomeFail', { n: done, f: failed }));\nelse if (!quiet) toast(T('toast.dlDone', { n: done }));\n"
-    "}\n(function nxt() {\nif (stop || i >= list.length) { finish(); return; }\nvar it = list[i++];\nbusy(true, T('toast.dlProg', { i: i, n: list.length, n"
-    "ame: it.name }), halt);\nfetch(dlUrl(it.path), { cache: 'no-store' }).then(function (r) {\nif (r.status === 401) { global.location.reload(); throw 0; "
-    "}\nif (!r.ok) throw new Error('http ' + r.status);\nreturn r.blob();\n}).then(function (b) {\nvar u = URL.createObjectURL(b);\nvar a = document.create"
-    "Element('a');\na.href = u; a.download = it.name;\ndocument.body.appendChild(a); a.click(); document.body.removeChild(a);\nsetTimeout(function () { URL"
-    ".revokeObjectURL(u); }, 60000);\ndone++; if (mark) markSaved(it.path);\nnxt();\n}).catch(function (e) {\nif (e === 0) return;  // the 401 reload is al"
-    "ready under way\nfailed++; nxt();\n});\n})();\n}\nfunction dlSel() { var l = selectedItems(); if (l.length) dlList(l); }\nfunction pushSel() {\nvar ks"
-    " = Object.keys(curSel());\nif (!ks.length) return;\nfetch('/api/ftp_push', {\nmethod: 'POST', headers: { 'Content-Type': 'application/json' },\nbody: "
-    "JSON.stringify({ paths: ks })\n}).then(res).then(function (res) {\nif (!res.ok) { toast(res.err || T('toast.ftpNeedUrl')); return; }\ntoast(T('toast.f"
-    "tpQueued', { n: res.queued }));\nclearSel();\n}).catch(function () { toast(T('toast.netErr')); });\n}\nfunction pushPending() {\nfetch('/api/ftp_push'"
-    ", { method: 'POST', body: '{}' })\n.then(res).then(function (res) {\nif (!res.ok) { toast(res.err || T('toast.ftpNeedUrl')); return; }\ntoast(T('toast"
-    ".ftpQueued', { n: res.queued })); pollFtp();\n}).catch(function () { toast(T('toast.netErr')); });\n}\nfunction pollFtp() {\nfetch('/api/ftp_status', "
-    "{ cache: 'no-store' }).then(res).then(function (s) {\nvar el = $('ftp-st');\nif (el) {\nel.textContent = T('cfg.ftp.stat', {\ns: s.status || '-', ok: "
-    "s.sent_ok, q: s.queued,\np: s.uploading \? (' ' + s.pct + '%') : '', k: (s.kbps > 0) \? (' \\u00B7 ' + s.kbps + ' KB/s') : ''\n});\n}\nif (!S.ftpTmr) "
-    "{\nS.ftpTmr = setInterval(function () {\nif ($('v-cfg').className.indexOf('on') >= 0) pollFtp();\n}, 1800);\n}\n}).catch(function () { /* settings tab"
-    " may be closed */ });\n}\nfunction fillMyIp() {\nfetch('/api/myip').then(res).then(function (d) {\nif (!d.ok || !d.ip) { toast(T('toast.ipFail')); ret"
-    "urn; }\nvar el = $('ftp_url');\nvar cur = (el.value || '').trim();\nif (cur) {\nvar m = cur.match(/^([a-zA-Z]+:\\/\\/)\?([^:\\/]+)(:\\d+)\?(\\/.*)\?$/"
-    ");\nvar proto = (m && m[1]) \? m[1] : 'ftp://';\nvar port = (m && m[3]) \? m[3] : ':2121';\nvar pth = (m && m[4]) \? m[4] : '';\nel.value = proto + d."
-    "ip + port + pth;\n} else {\nel.value = 'ftp://' + d.ip + ':2121';\n}\ntoast(T('toast.ipFilled', { ip: d.ip }));\n}).catch(function () { toast(T('toast"
-    ".netErr')); });\n}\nvar TXT_KEYS = ['wifi_mode', 'ap_ssid', 'ap_channel', 'sta_ssid',\n'ftp_url', 'ftp_user', 'ftp_remote_dir'];\nvar PASS_KEYS = ['ap"
-    "_pass', 'sta_pass', 'ftp_pass'];\nvar CHK_KEYS = ['ftp_enabled', 'ftp_auto_push', 'ftp_include_raw'];\nfunction loadCfg() {\nfetch('/api/config', { ca"
-    "che: 'no-store' }).then(res).then(function (c) {\nTXT_KEYS.forEach(function (k) { var el = $(k); if (el && c[k] !== undefined) el.value = c[k]; });\nC"
-    "HK_KEYS.forEach(function (k) { var el = $(k); if (el) el.checked = !!c[k]; });\nPASS_KEYS.forEach(function (k) { S.passSet[k] = !!c[k + '_set']; $(k)."
-    "value = ''; });\napplyPassPh();\n}).catch(function () { toast(T('toast.netErr')); });\n}\nfunction applyPassPh() {\nPASS_KEYS.forEach(function (k) {\n"
-    "var el = $(k); if (!el) return;\nvar own = el.getAttribute('data-tp');\nel.setAttribute('placeholder',\nS.passSet[k] \? T('cfg.pass.keep') : (own \? T"
-    "(own) : ''));\n});\n}\nfunction saveCfg(apply) {\nvar o = {};\n['ap_ssid', 'sta_ssid', 'ftp_url', 'ftp_user', 'ftp_remote_dir']\n.forEach(function (k)"
-    " { o[k] = $(k).value; });\nPASS_KEYS.forEach(function (k) { var v = $(k).value; if (v) o[k] = v; });\no.wifi_mode = +$('wifi_mode').value;\no.ap_chann"
-    "el = +$('ap_channel').value;\nCHK_KEYS.forEach(function (k) { o[k] = $(k).checked \? 1 : 0; });\nif (o.ap_pass && o.ap_pass.length < 8) { toast(T('toa"
-    "st.apPassShort')); return; }\nfetch('/api/config', {\nmethod: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(o)\n}).the"
-    "n(res).then(function (res) {\nif (!res.ok) { toast(T('toast.cfgFail')); return; }\nif (!apply) { toast(T('toast.cfgSaved')); return; }\ntoast(T('toast"
-    ".cfgApply'));\nfetch('/api/apply_wifi', { method: 'POST' });\n}).catch(function () { toast(T('toast.netErr')); });\n}\nfunction eye(id, btn) {\nvar el"
-    " = $(id); if (!el) return;\nel.type = (el.type === 'password') \? 'text' : 'password';\nbtn.style.color = (el.type === 'text') \? 'var(--ac)' : 'var(-"
-    "-sub)';\n}\nfunction bindGestures() {\nvar stage = $('mod-stage'), x0 = 0, y0 = 0, t0 = 0, armed = 0;\nfunction dragStart(x, y) { x0 = x; y0 = y; t0 ="
-    " Date.now(); armed = 1; }\nfunction dragEnd(x, y) {\nif (!armed) return;\narmed = 0;\nvar dx = x - x0, dy = y - y0;\nif (Date.now() - t0 > 700) return"
-    ";\nif (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.6) modStep(dx < 0 \? 1 : -1);\nelse if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.6) clos"
-    "eMod();\n}\nif (stage) {\nif (global.PointerEvent) {\nstage.addEventListener('pointerdown', function (e) {\nif (e.pointerType === 'mouse' && e.button "
-    "!== 0) return;\ndragStart(e.clientX, e.clientY);\nif (e.pointerType === 'mouse') e.preventDefault();\n});\nstage.addEventListener('pointerup', functio"
-    "n (e) { dragEnd(e.clientX, e.clientY); });\nstage.addEventListener('pointercancel', function () { armed = 0; });\nstage.addEventListener('pointerleave"
-    "', function () { armed = 0; });\n} else {\nstage.addEventListener('touchstart', function (e) {\nif (!e.touches || e.touches.length !== 1) return;\ndra"
-    "gStart(e.touches[0].clientX, e.touches[0].clientY);\n}, { passive: true });\nstage.addEventListener('touchend', function (e) {\nif (!e.changedTouches "
-    "|| !e.changedTouches.length) return;\ndragEnd(e.changedTouches[0].clientX, e.changedTouches[0].clientY);\n}, { passive: true });\n}\n}\ndocument.addEv"
-    "entListener('keydown', function (e) {\nif ($('mod').className.indexOf('on') < 0) return;\nif (e.key === 'ArrowRight') modStep(1);\nelse if (e.key === "
-    "'ArrowLeft') modStep(-1);\nelse if (e.key === 'Escape') closeMod();\n});\n}\nfunction bindDragScroll() {\nif (!global.PointerEvent) return;\neach(docu"
-    "ment.querySelectorAll('.bar,.subbar,.chips'), function (row) {\nvar px = 0, sl = 0, on = 0, moved = 0;\nrow.addEventListener('pointerdown', function ("
-    "e) {\nmoved = 0;\nif (e.pointerType === 'touch' || e.button !== 0) return;\nif (row.scrollWidth <= row.clientWidth + 1) return;\npx = e.clientX; sl = "
-    "row.scrollLeft; on = 1;\n});\nrow.addEventListener('pointermove', function (e) {\nif (!on) return;\nvar d = e.clientX - px;\nif (!moved && Math.abs(d)"
-    " < 4) return;\nmoved = 1;\nrow.scrollLeft = sl - d;\ne.preventDefault();\ne.stopPropagation();\n});\nfunction stop() { on = 0; }\nrow.addEventListener"
-    "('pointerup', stop);\nrow.addEventListener('pointercancel', stop);\nrow.addEventListener('pointerleave', stop);\nrow.addEventListener('click', functio"
-    "n (e) {\nif (moved) { e.preventDefault(); e.stopPropagation(); }\n}, true);\n});\n}\nfunction bindInfinite() {\nif (!global.IntersectionObserver) retu"
-    "rn;\nvar sentinel = $('endline');\nS.io = new IntersectionObserver(function (ents) {\nfor (var i = 0; i < ents.length; i++) {\nif (ents[i].isIntersect"
-    "ing && $('btn-more').style.display !== 'none') loadMore();\n}\n}, { rootMargin: '600px' });\nS.io.observe($('btn-more'));\nif (sentinel) S.io.observe("
-    "sentinel);\n}\nfunction init() {\ncurLang = pickLang();\nbuildLangSel();\napplyTheme(load(LS.theme) || 'auto');\nvar d = load(LS.dens); if (d === 's' "
-    "|| d === 'm' || d === 'l') S.dens = d;\nvar g = load(LS.grp); if (g === '0') S.grpDate = 0;\nvar q = load(LS.sq); if (q === 'prev' || q === 'orig') S."
-    "svQuality = q;\nloadSaved();\napplyLang();\nsetDens(S.dens);\n$('btn-grp').className = 'chip sm' + (S.grpDate \? ' on' : '');\n$('btn-grp').textConten"
-    "t = T(S.grpDate \? 'group.byDate' : 'group.flat');\n$('save_quality').value = S.svQuality;\nbindGestures();\nbindDragScroll();\nbindInfinite();\nloadM"
-    "ore();\nupdateStatline();\nS.statTmr = setInterval(updateStatline, 15000);\n}\nfunction setLang(c) {\nif (!dicts()[c]) return;\ncurLang = c; store(LS."
-    "lang, c);\napplyLang();\n$('btn-grp').textContent = T(S.grpDate \? 'group.byDate' : 'group.flat');\nrenderSel();\n}\nglobal.Z = {\nswTab: swTab, setF:"
-    " setF, setDate: setDate, toggleGrp: toggleGrp, toggleUnsaved: toggleUnsaved,\nsetDens: setDens, loadMore: loadMore, refreshCur: refreshCur, toggleAll:"
-    " toggleAll, clearSel: clearSel,\nopenSdMode: openSdMode, fsUp: fsUp, openMod: openMod, closeMod: closeMod, modStep: modStep,\nsaveOne: saveOne, saveSe"
-    "l: saveSel, dlSel: dlSel, pushSel: pushSel, pushPending: pushPending,\nsvStep: svStep, svMarkNext: svMarkNext, svClose: svClose,\nsetSaveQuality: setS"
-    "aveQuality, clearSavedMarks: clearSavedMarks,\nfillMyIp: fillMyIp, saveCfg: saveCfg, loadCfg: loadCfg, eye: eye,\nsetLang: setLang, cycleTheme: cycleT"
-    "heme, T: T, _s: S, _init: init,\n_share: { can: canShareFiles, mode: saveModeName, doShare: doShare }\n};\nif (document.readyState === 'loading') docu"
-    "ment.addEventListener('DOMContentLoaded', init);\nelse init();\n})(window);</script></body></html>"
+    "eName();\nif (mode === 'share') {\nif (!list.length) { toast(T('toast.noPhoto')); return; }\nprepareShare(list.slice(), 0);\nreturn;\n}\nif (!photos.l"
+    "ength) {\ntoast(T('toast.noPhoto'));\ndlList(list, 0, 1);   // quiet: do not overwrite the explanation we just showed\nreturn;\n}\nif (others > 0) toa"
+    "st(T('toast.photoOnly', { n: others }));\nif (mode === 'ios') svOpen(photos);\nelse dlList(photos, 1);\n}\nvar SHARE_MAX_BYTES = 350 * 1024 * 1024;\nv"
+    "ar SHARE_MIME = { jpg: 'image/jpeg', arw: 'image/x-sony-arw', mp4: 'video/mp4' };\nfunction mimeOf(it) { return SHARE_MIME[it.kind] || 'application/oc"
+    "tet-stream'; }\nvar SHARE_DROP_ORDER = ['file', 'arw', 'mp4'];\nfunction largestShareable(files, items) {\nif (!navigator.canShare) return null;\ntry "
+    "{ if (files.length && navigator.canShare({ files: files })) return { files: files, items: items }; }\ncatch (e) { /* vai trinh duyet nem loi khi gap k"
+    "ieu la */ }\nfor (var i = 0; i < SHARE_DROP_ORDER.length; i++) {\nvar drop = SHARE_DROP_ORDER.slice(0, i + 1);\nvar nf = [], ni = [];\nfor (var j = 0;"
+    " j < items.length; j++) {\nif (drop.indexOf(items[j].kind) < 0) { nf.push(files[j]); ni.push(items[j]); }\n}\nif (!nf.length) continue;\ntry { if (nav"
+    "igator.canShare({ files: nf })) return { files: nf, items: ni }; } catch (e) {}\n}\nreturn null;\n}\nfunction prepareShare(list, skipped) {\nvar total"
+    " = 0;\nlist.forEach(function (it) { total += (+it.size || 0); });\nif (total > SHARE_MAX_BYTES) {\ntoast(T('toast.batchTooBig', {\nmb: Math.round(tota"
+    "l / 1048576), max: Math.round(SHARE_MAX_BYTES / 1048576)\n}));\nreturn;\n}\nbusy(true, T('save.preparing', { i: 0, n: list.length }));\nvar files = []"
+    ";\nvar chain = Promise.resolve();\nlist.forEach(function (it, i) {\nchain = chain.then(function () {\nbusy(true, T('save.preparing', { i: i + 1, n: li"
+    "st.length }));\nreturn fetch(origUrl(it.path), { cache: 'no-store' }).then(function (r) {\nif (r.status === 401) { global.location.reload(); throw 0; "
+    "}\nif (!r.ok) throw new Error('http ' + r.status);\nreturn r.blob();\n}).then(function (b) {\nfiles.push(new File([b], it.name, { type: mimeOf(it) }))"
+    ";\n});\n});\n});\nchain.then(function () {\nbusy(false);\nif (!files.length) { toast(T('toast.shareFail')); return; }\nvar pick = largestShareable(fil"
+    "es, list);\nif (!pick) { toast(T('toast.shareFail')); return; }\nS.pending = { files: pick.files, items: pick.items,\nskipped: (skipped || 0) + (files"
+    ".length - pick.files.length) };\naskShare();\n}).catch(function () {\nbusy(false); toast(T('toast.shareFail'));\n});\n}\nfunction askShare() {\nvar p "
+    "= S.pending; if (!p) return;\nvar t = $('toast');\nt.innerHTML = '';\nvar sp = document.createElement('span');\nsp.textContent = (p.skipped \? T('toas"
+    "t.sheetSkipped', { n: p.skipped }) + '  ' : '') +\nT('save.ready', { n: p.files.length }) + '  ';\nt.appendChild(sp);\nvar b = document.createElement("
+    "'button');\nb.className = 'btn sm pri'; b.textContent = T('save.openSheet');\nb.onclick = doShare;\nt.appendChild(b);\nt.className = 'toast on';\nif ("
+    "toastTmr) clearTimeout(toastTmr);\ntoastTmr = setTimeout(function () { t.className = 'toast'; t.innerHTML = ''; }, 12000);\n}\nfunction doShare() {\nv"
+    "ar p = S.pending; if (!p) return;\n$('toast').className = 'toast'; $('toast').innerHTML = '';\nnavigator.share({ files: p.files, title: T('app.title')"
+    " }).then(function () {\np.items.forEach(function (it) { markSaved(it.path); });\nflushSaved(); rerenderGal(); clearSel();\ntoast(T('toast.shareDone', "
+    "{ n: p.files.length }));\nS.pending = null;\n}).catch(function (e) {\nif (e && e.name === 'AbortError') { toast(T('toast.shareCancel')); return; }\nto"
+    "ast(T('toast.shareFail'));\n});\n}\nfunction svOpen(list) {\nS.svList = list; S.svIdx = 0;\n$('sv-hint').innerHTML = '';\nvar h = $('sv-hint');\nvar s"
+    "trong = document.createElement('b'); strong.textContent = T('save.ios.step1');\nh.appendChild(strong);\nh.appendChild(document.createTextNode(' ' + T("
+    "'save.ios.step2')));\n$('saver').className = 'saver on';\nsvShow();\n}\nfunction svShow() {\nvar it = S.svList[S.svIdx]; if (!it) { svClose(); return;"
+    " }\n$('sv-img').src = viewUrl(it);\n$('sv-img').alt = it.name;\n$('sv-meta').textContent = it.name + '  \\u00B7  ' + fmtSz(it.size) + (it.date \? '  \\"
+    "u00B7  ' + it.date : '');\n$('sv-prog').textContent = (S.svIdx + 1) + ' / ' + S.svList.length;\n$('sv-prev').disabled = S.svIdx <= 0;\n$('sv-next').te"
+    "xtContent = T(S.svIdx >= S.svList.length - 1 \? 'save.finish' : 'save.saved');\n}\nfunction svStep(d) {\nvar n = S.svIdx + d;\nif (n < 0 || n >= S.svL"
+    "ist.length) return;\nS.svIdx = n; svShow();\n}\nfunction svMarkNext() {\nvar it = S.svList[S.svIdx];\nif (it) markSaved(it.path);\nif (S.svIdx >= S.sv"
+    "List.length - 1) {\nflushSaved(); svClose();\ntoast(T('toast.saveDone', { n: S.svList.length }));\nclearSel(); rerenderGal();\nreturn;\n}\nS.svIdx++; "
+    "svShow();\n}\nfunction svClose() {\n$('saver').className = 'saver';\n$('sv-img').removeAttribute('src');\nflushSaved(); rerenderGal();\n}\nfunction se"
+    "tSaveQuality(v) { S.svQuality = v; store(LS.sq, v); if ($('saver').className.indexOf('on') >= 0) svShow(); }\nfunction dlList(list, mark, quiet) {\nif"
+    " (!list.length) return;\nvar i = 0, done = 0, failed = 0, stop = 0;\nfunction halt() { stop = 1; }\nfunction finish() {\nbusy(false);\nif (mark && don"
+    "e) { flushSaved(); rerenderGal(); }\nif (stop) toast(T('toast.dlStopped', { n: done }));\nelse if (failed) toast(T('toast.dlSomeFail', { n: done, f: f"
+    "ailed }));\nelse if (!quiet) toast(T('toast.dlDone', { n: done }));\n}\n(function nxt() {\nif (stop || i >= list.length) { finish(); return; }\nvar it"
+    " = list[i++];\nbusy(true, T('toast.dlProg', { i: i, n: list.length, name: it.name }), halt);\nfetch(dlUrl(it.path), { cache: 'no-store' }).then(functi"
+    "on (r) {\nif (r.status === 401) { global.location.reload(); throw 0; }\nif (!r.ok) throw new Error('http ' + r.status);\nreturn r.blob();\n}).then(fun"
+    "ction (b) {\nvar u = URL.createObjectURL(b);\nvar a = document.createElement('a');\na.href = u; a.download = it.name;\ndocument.body.appendChild(a); a"
+    ".click(); document.body.removeChild(a);\nsetTimeout(function () { URL.revokeObjectURL(u); }, 60000);\ndone++; if (mark) markSaved(it.path);\nnxt();\n}"
+    ").catch(function (e) {\nif (e === 0) return;  // the 401 reload is already under way\nfailed++; nxt();\n});\n})();\n}\nfunction dlSel() { var l = sele"
+    "ctedItems(); if (l.length) dlList(l); }\nfunction pushSel() {\nvar ks = Object.keys(curSel());\nif (!ks.length) return;\nfetch('/api/ftp_push', {\nmet"
+    "hod: 'POST', headers: { 'Content-Type': 'application/json' },\nbody: JSON.stringify({ paths: ks })\n}).then(res).then(function (res) {\nif (!res.ok) {"
+    " toast(res.err || T('toast.ftpNeedUrl')); return; }\ntoast(T('toast.ftpQueued', { n: res.queued }));\nclearSel();\n}).catch(function () { toast(T('toa"
+    "st.netErr')); });\n}\nfunction pushPending() {\nfetch('/api/ftp_push', { method: 'POST', body: '{}' })\n.then(res).then(function (res) {\nif (!res.ok)"
+    " { toast(res.err || T('toast.ftpNeedUrl')); return; }\ntoast(T('toast.ftpQueued', { n: res.queued })); pollFtp();\n}).catch(function () { toast(T('toa"
+    "st.netErr')); });\n}\nfunction pollFtp() {\nfetch('/api/ftp_status', { cache: 'no-store' }).then(res).then(function (s) {\nvar el = $('ftp-st');\nif ("
+    "el) {\nel.textContent = T('cfg.ftp.stat', {\ns: s.status || '-', ok: s.sent_ok, q: s.queued,\np: s.uploading \? (' ' + s.pct + '%') : '', k: (s.kbps >"
+    " 0) \? (' \\u00B7 ' + s.kbps + ' KB/s') : ''\n});\n}\nif (!S.ftpTmr) {\nS.ftpTmr = setInterval(function () {\nif ($('v-cfg').className.indexOf('on') >"
+    "= 0) pollFtp();\n}, 1800);\n}\n}).catch(function () { /* settings tab may be closed */ });\n}\nfunction fillMyIp() {\nfetch('/api/myip').then(res).the"
+    "n(function (d) {\nif (!d.ok || !d.ip) { toast(T('toast.ipFail')); return; }\nvar el = $('ftp_url');\nvar cur = (el.value || '').trim();\nif (cur) {\nv"
+    "ar m = cur.match(/^([a-zA-Z]+:\\/\\/)\?([^:\\/]+)(:\\d+)\?(\\/.*)\?$/);\nvar proto = (m && m[1]) \? m[1] : 'ftp://';\nvar port = (m && m[3]) \? m[3] :"
+    " ':2121';\nvar pth = (m && m[4]) \? m[4] : '';\nel.value = proto + d.ip + port + pth;\n} else {\nel.value = 'ftp://' + d.ip + ':2121';\n}\ntoast(T('to"
+    "ast.ipFilled', { ip: d.ip }));\n}).catch(function () { toast(T('toast.netErr')); });\n}\nvar TXT_KEYS = ['wifi_mode', 'ap_ssid', 'ap_channel', 'sta_ss"
+    "id',\n'ftp_url', 'ftp_user', 'ftp_remote_dir'];\nvar PASS_KEYS = ['ap_pass', 'sta_pass', 'ftp_pass'];\nvar CHK_KEYS = ['ftp_enabled', 'ftp_auto_push',"
+    " 'ftp_include_raw'];\nfunction loadCfg() {\nfetch('/api/config', { cache: 'no-store' }).then(res).then(function (c) {\nTXT_KEYS.forEach(function (k) {"
+    " var el = $(k); if (el && c[k] !== undefined) el.value = c[k]; });\nCHK_KEYS.forEach(function (k) { var el = $(k); if (el) el.checked = !!c[k]; });\nP"
+    "ASS_KEYS.forEach(function (k) { S.passSet[k] = !!c[k + '_set']; $(k).value = ''; });\napplyPassPh();\n}).catch(function () { toast(T('toast.netErr'));"
+    " });\n}\nfunction applyPassPh() {\nPASS_KEYS.forEach(function (k) {\nvar el = $(k); if (!el) return;\nvar own = el.getAttribute('data-tp');\nel.setAtt"
+    "ribute('placeholder',\nS.passSet[k] \? T('cfg.pass.keep') : (own \? T(own) : ''));\n});\n}\nfunction saveCfg(apply) {\nvar o = {};\n['ap_ssid', 'sta_s"
+    "sid', 'ftp_url', 'ftp_user', 'ftp_remote_dir']\n.forEach(function (k) { o[k] = $(k).value; });\nPASS_KEYS.forEach(function (k) { var v = $(k).value; i"
+    "f (v) o[k] = v; });\no.wifi_mode = +$('wifi_mode').value;\no.ap_channel = +$('ap_channel').value;\nCHK_KEYS.forEach(function (k) { o[k] = $(k).checked"
+    " \? 1 : 0; });\nif (o.ap_pass && o.ap_pass.length < 8) { toast(T('toast.apPassShort')); return; }\nfetch('/api/config', {\nmethod: 'POST', headers: { "
+    "'Content-Type': 'application/json' }, body: JSON.stringify(o)\n}).then(res).then(function (res) {\nif (!res.ok) { toast(T('toast.cfgFail')); return; }"
+    "\nif (!apply) { toast(T('toast.cfgSaved')); return; }\ntoast(T('toast.cfgApply'));\nfetch('/api/apply_wifi', { method: 'POST' });\n}).catch(function ("
+    ") { toast(T('toast.netErr')); });\n}\nfunction eye(id, btn) {\nvar el = $(id); if (!el) return;\nel.type = (el.type === 'password') \? 'text' : 'passw"
+    "ord';\nbtn.style.color = (el.type === 'text') \? 'var(--ac)' : 'var(--sub)';\n}\nfunction bindGestures() {\nvar stage = $('mod-stage'), x0 = 0, y0 = 0"
+    ", t0 = 0, armed = 0;\nfunction dragStart(x, y) { x0 = x; y0 = y; t0 = Date.now(); armed = 1; }\nfunction dragEnd(x, y) {\nif (!armed) return;\narmed ="
+    " 0;\nvar dx = x - x0, dy = y - y0;\nif (Date.now() - t0 > 700) return;\nif (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.6) modStep(dx < 0 \? "
+    "1 : -1);\nelse if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.6) closeMod();\n}\nif (stage) {\nif (global.PointerEvent) {\nstage.addEventListener('poi"
+    "nterdown', function (e) {\nif (e.pointerType === 'mouse' && e.button !== 0) return;\ndragStart(e.clientX, e.clientY);\nif (e.pointerType === 'mouse') "
+    "e.preventDefault();\n});\nstage.addEventListener('pointerup', function (e) { dragEnd(e.clientX, e.clientY); });\nstage.addEventListener('pointercancel"
+    "', function () { armed = 0; });\nstage.addEventListener('pointerleave', function () { armed = 0; });\n} else {\nstage.addEventListener('touchstart', f"
+    "unction (e) {\nif (!e.touches || e.touches.length !== 1) return;\ndragStart(e.touches[0].clientX, e.touches[0].clientY);\n}, { passive: true });\nstag"
+    "e.addEventListener('touchend', function (e) {\nif (!e.changedTouches || !e.changedTouches.length) return;\ndragEnd(e.changedTouches[0].clientX, e.chan"
+    "gedTouches[0].clientY);\n}, { passive: true });\n}\n}\ndocument.addEventListener('keydown', function (e) {\nif ($('mod').className.indexOf('on') < 0) "
+    "return;\nif (e.key === 'ArrowRight') modStep(1);\nelse if (e.key === 'ArrowLeft') modStep(-1);\nelse if (e.key === 'Escape') closeMod();\n});\n}\nfunc"
+    "tion bindDragScroll() {\nif (!global.PointerEvent) return;\neach(document.querySelectorAll('.bar,.subbar,.chips'), function (row) {\nvar px = 0, sl = "
+    "0, on = 0, moved = 0;\nrow.addEventListener('pointerdown', function (e) {\nmoved = 0;\nif (e.pointerType === 'touch' || e.button !== 0) return;\nif (r"
+    "ow.scrollWidth <= row.clientWidth + 1) return;\npx = e.clientX; sl = row.scrollLeft; on = 1;\n});\nrow.addEventListener('pointermove', function (e) {\n"
+    "if (!on) return;\nvar d = e.clientX - px;\nif (!moved && Math.abs(d) < 4) return;\nmoved = 1;\nrow.scrollLeft = sl - d;\ne.preventDefault();\ne.stopPr"
+    "opagation();\n});\nfunction stop() { on = 0; }\nrow.addEventListener('pointerup', stop);\nrow.addEventListener('pointercancel', stop);\nrow.addEventLi"
+    "stener('pointerleave', stop);\nrow.addEventListener('click', function (e) {\nif (moved) { e.preventDefault(); e.stopPropagation(); }\n}, true);\n});\n"
+    "}\nfunction bindInfinite() {\nif (!global.IntersectionObserver) return;\nvar sentinel = $('endline');\nS.io = new IntersectionObserver(function (ents)"
+    " {\nfor (var i = 0; i < ents.length; i++) {\nif (ents[i].isIntersecting && $('btn-more').style.display !== 'none') loadMore();\n}\n}, { rootMargin: '6"
+    "00px' });\nS.io.observe($('btn-more'));\nif (sentinel) S.io.observe(sentinel);\n}\nfunction init() {\ncurLang = pickLang();\nbuildLangSel();\napplyThe"
+    "me(load(LS.theme) || 'auto');\nvar d = load(LS.dens); if (d === 's' || d === 'm' || d === 'l') S.dens = d;\nvar g = load(LS.grp); if (g === '0') S.grp"
+    "Date = 0;\nvar q = load(LS.sq); if (q === 'prev' || q === 'orig') S.svQuality = q;\nloadSaved();\napplyLang();\nsetDens(S.dens);\n$('btn-grp').classNa"
+    "me = 'chip sm' + (S.grpDate \? ' on' : '');\n$('btn-grp').textContent = T(S.grpDate \? 'group.byDate' : 'group.flat');\n$('save_quality').value = S.sv"
+    "Quality;\nbindGestures();\nbindDragScroll();\nbindInfinite();\nloadMore();\nupdateStatline();\nS.statTmr = setInterval(updateStatline, 15000);\n}\nfun"
+    "ction setLang(c) {\nif (!dicts()[c]) return;\ncurLang = c; store(LS.lang, c);\napplyLang();\n$('btn-grp').textContent = T(S.grpDate \? 'group.byDate' "
+    ": 'group.flat');\nrenderSel();\n}\nglobal.Z = {\nswTab: swTab, setF: setF, setDate: setDate, toggleGrp: toggleGrp, toggleUnsaved: toggleUnsaved,\nsetD"
+    "ens: setDens, loadMore: loadMore, refreshCur: refreshCur, toggleAll: toggleAll, clearSel: clearSel,\nopenSdMode: openSdMode, fsUp: fsUp, openMod: open"
+    "Mod, closeMod: closeMod, modStep: modStep,\nsaveOne: saveOne, saveSel: saveSel, dlSel: dlSel, pushSel: pushSel, pushPending: pushPending,\nsvStep: svS"
+    "tep, svMarkNext: svMarkNext, svClose: svClose,\nsetSaveQuality: setSaveQuality, clearSavedMarks: clearSavedMarks,\nfillMyIp: fillMyIp, saveCfg: saveCf"
+    "g, loadCfg: loadCfg, eye: eye,\nsetLang: setLang, cycleTheme: cycleTheme, T: T, _s: S, _init: init,\n_share: { can: canShareFiles, mode: saveModeName,"
+    " doShare: doShare }\n};\nif (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);\nelse init();\n})(window);</scrip"
+    "t></body></html>"
     ;
 
 static const char g_zvp_share_auth_html[] = ZVP_WEB_AUTH_ACTIVE;

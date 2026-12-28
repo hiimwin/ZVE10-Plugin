@@ -104,6 +104,7 @@
   "toast.dirFail": "Could not read the folder.",
   "toast.noPhoto": "Only JPG photos can go straight into Photos.",
   "toast.photoOnly": "{n} non-JPG file(s) were skipped.",
+  "toast.sheetSkipped": "The system would not take {n} file(s), so they were skipped.",
   "toast.batchTooBig": "This batch is {mb} MB. Select fewer files ({max} MB per round at most).",
   "toast.shareFail": "The share sheet is not available here.",
   "toast.shareDone": "Handed {n} file(s) to the share sheet.",
