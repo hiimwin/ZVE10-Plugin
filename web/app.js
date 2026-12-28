@@ -142,9 +142,12 @@ function toast(m) {
   if (toastTmr) clearTimeout(toastTmr);
   toastTmr = setTimeout(function () { t.className = 'toast'; }, 2600);
 }
-function busy(on, txt) {
+function busy(on, txt, onStop) {
   $('busy').className = 'busy' + (on ? ' on' : '');
   $('busy-txt').textContent = txt || '';
+  // Only a job that can actually be abandoned puts the button on screen.
+  var b = $('busy-stop');
+  if (b) { b.style.display = (on && onStop) ? '' : 'none'; b.onclick = onStop || null; }
 }
 function isIOS() {
   var ua = navigator.userAgent || '';
@@ -741,21 +744,45 @@ function svClose() {
 function setSaveQuality(v) { S.svQuality = v; store(LS.sq, v); if ($('saver').className.indexOf('on') >= 0) svShow(); }
 
 /* --- path C: plain sequential download */
+/* This used to fire one <a download> every 420 ms and hope: a finished file
+   looked exactly like a failed one, a 25 MB raw crawling over Wi-Fi showed
+   nothing at all, and once started it could not be called off.  Fetch them one
+   at a time instead, the way sharing already does, so the count on screen is
+   the true one, a failure is counted rather than lost, and Stop stops it. */
 function dlList(list, mark, quiet) {
   if (!list.length) return;
-  if (!quiet) toast(T('toast.dlStart', { n: list.length }));
-  var i = 0;
+  var i = 0, done = 0, failed = 0, stop = 0;
+  function halt() { stop = 1; }
+
+  function finish() {
+    busy(false);
+    if (mark && done) { flushSaved(); rerenderGal(); }
+    if (stop) toast(T('toast.dlStopped', { n: done }));
+    else if (failed) toast(T('toast.dlSomeFail', { n: done, f: failed }));
+    else if (!quiet) toast(T('toast.dlDone', { n: done }));
+  }
+
   (function nxt() {
-    if (i >= list.length) {
-      if (mark) { flushSaved(); rerenderGal(); }
-      return;
-    }
+    if (stop || i >= list.length) { finish(); return; }
     var it = list[i++];
-    var a = document.createElement('a');
-    a.href = dlUrl(it.path); a.download = it.name;
-    document.body.appendChild(a); a.click(); document.body.removeChild(a);
-    if (mark) markSaved(it.path);
-    setTimeout(nxt, 420);
+    busy(true, T('toast.dlProg', { i: i, n: list.length, name: it.name }), halt);
+    fetch(dlUrl(it.path), { cache: 'no-store' }).then(function (r) {
+      if (r.status === 401) { global.location.reload(); throw 0; }
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.blob();
+    }).then(function (b) {
+      var u = URL.createObjectURL(b);
+      var a = document.createElement('a');
+      a.href = u; a.download = it.name;
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      // The browser still needs the blob after the click; let go of it later.
+      setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
+      done++; if (mark) markSaved(it.path);
+      nxt();
+    }).catch(function (e) {
+      if (e === 0) return;  // the 401 reload is already under way
+      failed++; nxt();
+    });
   })();
 }
 function dlSel() { var l = selectedItems(); if (l.length) dlList(l); }

@@ -239,6 +239,7 @@ button{cursor:pointer;background:none;border:none}
 .busy{position:fixed;inset:0;z-index:65;display:none;flex-direction:column;align-items:center;justify-content:center;
   gap:14px;background:rgba(0,0,0,.72);color:#fff;font-size:13px;text-align:center;padding:24px}
 .busy.on{display:flex}
+#busy-txt{max-width:280px;word-break:break-word}
 .spin{width:38px;height:38px;border-radius:50%;border:3px solid rgba(255,255,255,.25);
   border-top-color:var(--ac);animation:sp .8s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
